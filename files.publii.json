@@ -1,0 +1,517 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "4e6550c347c75f84a53edba1025f5011"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "4e1c6244455e2a19ec7b294b7b1c2331"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "a0ba884548820066dfadd8416036abba"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "c8f24385262425ace55bdac985c878df"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "dafec4f87fead6718cb125f0b0fc8441"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/ismail-chaudhry",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/ismail-chaudhry/index.html",
+        "type": "file",
+        "md5": "801c358cfe2d7fbb5c6ca16b5e48e9a2"
+    },
+    {
+        "path": "authors/ismail-chaudhry/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/ismail-chaudhry/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/ismail-chaudhry/page/2/index.html",
+        "type": "file",
+        "md5": "f37e5818215eaf536c6dd1489baa634e"
+    },
+    {
+        "path": "authors/ismail-chaudhry/page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/ismail-chaudhry/page/3/index.html",
+        "type": "file",
+        "md5": "af40c501f7c4d8366a33f0829e82088d"
+    },
+    {
+        "path": "authors/ismail-chaudhry/page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/ismail-chaudhry/page/4/index.html",
+        "type": "file",
+        "md5": "3e341fa6c1291032f0fd7df7c7afaff8"
+    },
+    {
+        "path": "authors/ismail-chaudhry/page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/ismail-chaudhry/page/5/index.html",
+        "type": "file",
+        "md5": "a662c055328823846604ecd745f8c103"
+    },
+    {
+        "path": "crafting-elegance-transform-your-space-with-handmade-living-room-sets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/crafting-elegance-transform-your-space-with-handmade-living-room-sets/index.html",
+        "type": "file",
+        "md5": "8216a89fb81f0135faad5071a223bea2"
+    },
+    {
+        "path": "discover-the-elegance-a-guide-to-high-end-furniture-trends-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-elegance-a-guide-to-high-end-furniture-trends-in-the-usa/index.html",
+        "type": "file",
+        "md5": "47a00d2ab9d015f93d349ebeb7916383"
+    },
+    {
+        "path": "discover-the-latest-trends-in-the-gu-furniture-catalog-a-guide-for-usa-shoppers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-latest-trends-in-the-gu-furniture-catalog-a-guide-for-usa-shoppers/index.html",
+        "type": "file",
+        "md5": "aabed6c7118ca041b59e125fe989fe5b"
+    },
+    {
+        "path": "discover-the-latest-trends-in-the-homey-design-catalog-for-2024",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-the-latest-trends-in-the-homey-design-catalog-for-2024/index.html",
+        "type": "file",
+        "md5": "0d2d391fe49455b72bee8a4f473f6dd5"
+    },
+    {
+        "path": "discover-unique-handmade-furniture-for-sale-enhance-your-living-space",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/discover-unique-handmade-furniture-for-sale-enhance-your-living-space/index.html",
+        "type": "file",
+        "md5": "700fe24adf24c78e31f80e70d2ef8a0d"
+    },
+    {
+        "path": "elevate-your-living-space-with-the-exquisite-homey-design-collection",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/elevate-your-living-space-with-the-exquisite-homey-design-collection/index.html",
+        "type": "file",
+        "md5": "16b7662133628c86fbb6cfa426d20f85"
+    },
+    {
+        "path": "enhance-your-bedroom-elegance-a-guide-to-victorian-dressers-and-nightstands",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-bedroom-elegance-a-guide-to-victorian-dressers-and-nightstands/index.html",
+        "type": "file",
+        "md5": "747d7e147a4bdac0763f7dd9905fa005"
+    },
+    {
+        "path": "enhance-your-home-with-artisan-living-room-furniture-a-timeless-touch",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-home-with-artisan-living-room-furniture-a-timeless-touch/index.html",
+        "type": "file",
+        "md5": "5a3458475fbadf580f3113896f0c7bc1"
+    },
+    {
+        "path": "enhance-your-living-space-with-elegant-victorian-end-tables",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-living-space-with-elegant-victorian-end-tables/index.html",
+        "type": "file",
+        "md5": "e314e49e850807e197f3f0b52a429daf"
+    },
+    {
+        "path": "enhance-your-space-with-premium-homey-design-furniture-styles",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/enhance-your-space-with-premium-homey-design-furniture-styles/index.html",
+        "type": "file",
+        "md5": "acbf3553a42d290d67e4d97b1c7c02b5"
+    },
+    {
+        "path": "exploring-flexible-payment-options-buy-now-pay-later-furniture-in-the-usa",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-flexible-payment-options-buy-now-pay-later-furniture-in-the-usa/index.html",
+        "type": "file",
+        "md5": "4191e096131740aef1b988977f72f09a"
+    },
+    {
+        "path": "exploring-the-elegance-and-versatility-of-esf-furniture-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-elegance-and-versatility-of-esf-furniture-for-your-home/index.html",
+        "type": "file",
+        "md5": "c0eb5bb35c451afa84768aeb0d7bcb0a"
+    },
+    {
+        "path": "exploring-the-elegance-of-victorian-dressers-and-nightstands-for-modern-homes",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-elegance-of-victorian-dressers-and-nightstands-for-modern-homes/index.html",
+        "type": "file",
+        "md5": "0f7274c32053d04044bd2ce0abdae79e"
+    },
+    {
+        "path": "exploring-the-latest-trends-in-art-furniture-catalog-for-your-usa-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/exploring-the-latest-trends-in-art-furniture-catalog-for-your-usa-home/index.html",
+        "type": "file",
+        "md5": "1da0782ccaa24b2a7153718ffc847cec"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "075f08d0d47a4b740f2e3ed972e9a5ca"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "21fe377020f88347e88bc7659ec356a8"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "b9315025b7cfeeb0a12aa6f1a4fb4365"
+    },
+    {
+        "path": "maximize-your-space-smart-furniture-solutions-for-a-modern-usa-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/maximize-your-space-smart-furniture-solutions-for-a-modern-usa-home/index.html",
+        "type": "file",
+        "md5": "ee2a97ecca98a2b13928ad8304d2d3df"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/Mobilia-Cleopatra-Logo.webp",
+        "type": "file",
+        "md5": "d15ae83c31afefc4dce17b169693afaf"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-2xl.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-lg.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-md.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-sm.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-xl.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "/media/website/responsive/Mobilia-Cleopatra-Logo-xs.webp",
+        "type": "file",
+        "md5": "d816588c2ba74f58e7c8fec3996b3c22"
+    },
+    {
+        "path": "page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/2/index.html",
+        "type": "file",
+        "md5": "481f67e9b2ff4acfd8021b24ab02e684"
+    },
+    {
+        "path": "page/3",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/3/index.html",
+        "type": "file",
+        "md5": "d6b90dad56f5bbce360de85d343cbfe0"
+    },
+    {
+        "path": "page/4",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/4/index.html",
+        "type": "file",
+        "md5": "3672fd5bcae86a691065c60ad2e63c07"
+    },
+    {
+        "path": "page/5",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/page/5/index.html",
+        "type": "file",
+        "md5": "da29be1efe4c0a7495592a8bb47cc2cb"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "e780500f4197e4b58d63388cd901c041"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "b398d3b3a6e3ef1219d3844ac98ff746"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "50558997c9b7f9383afa37d8417ab230"
+    },
+    {
+        "path": "timeless-elegance-discovering-victorian-sofas-and-loveseats-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-discovering-victorian-sofas-and-loveseats-for-your-home/index.html",
+        "type": "file",
+        "md5": "7c57c5b617705d498d5a68037af188f0"
+    },
+    {
+        "path": "timeless-elegance-elevate-your-home-decor-with-victorian-dressers-and-nightstands",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-elevate-your-home-decor-with-victorian-dressers-and-nightstands/index.html",
+        "type": "file",
+        "md5": "c278991ef68d758380e6a1bf3ce288ac"
+    },
+    {
+        "path": "timeless-elegance-exploring-victorian-coffee-tables-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-exploring-victorian-coffee-tables-for-your-home/index.html",
+        "type": "file",
+        "md5": "c6a9b1ed34828b6887185a8d741b9731"
+    },
+    {
+        "path": "timeless-elegance-exploring-victorian-dining-sets-for-your-home",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-exploring-victorian-dining-sets-for-your-home/index.html",
+        "type": "file",
+        "md5": "e823958c721ef6b626a571599056e99c"
+    },
+    {
+        "path": "timeless-elegance-incorporating-french-style-furniture-into-your-home-decor",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-incorporating-french-style-furniture-into-your-home-decor/index.html",
+        "type": "file",
+        "md5": "c48351ba8565ac8fcf7371dc75455ea6"
+    },
+    {
+        "path": "timeless-elegance-transform-your-dining-room-with-victorian-buffets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-transform-your-dining-room-with-victorian-buffets/index.html",
+        "type": "file",
+        "md5": "f5e120615c19f66486083b878dfb3efb"
+    },
+    {
+        "path": "timeless-elegance-transform-your-home-with-victorian-dining-sets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/timeless-elegance-transform-your-home-with-victorian-dining-sets/index.html",
+        "type": "file",
+        "md5": "924fb159c7924cd743dd13ad8ae6f708"
+    },
+    {
+        "path": "transform-your-space-choosing-the-perfect-victorian-living-room-sets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-choosing-the-perfect-victorian-living-room-sets/index.html",
+        "type": "file",
+        "md5": "b6cdab5c733d17f3f87d572a8d888171"
+    },
+    {
+        "path": "transform-your-space-top-10-usa-made-furniture-trends-to-watch",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/transform-your-space-top-10-usa-made-furniture-trends-to-watch/index.html",
+        "type": "file",
+        "md5": "9cf48fff46e185fac2736d79ab05e80b"
+    },
+    {
+        "path": "victorian-dining-chairs-elevate-your-dining-room-with-antique-elegance",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/victorian-dining-chairs-elevate-your-dining-room-with-antique-elegance/index.html",
+        "type": "file",
+        "md5": "f53be83b398aa5bb999ff80d20a7cd63"
+    }
+]
